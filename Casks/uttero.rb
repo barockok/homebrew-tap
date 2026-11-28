@@ -1,6 +1,6 @@
 cask "uttero" do
-  version "0.1.13"
-  sha256 "402a41a0d56d9b8a9353521f9a0a156b746fa5cf5e225d4bacf94cdb9f4f3bf6"
+  version "0.1.14"
+  sha256 "53cf3a89c3f36ca4cbf1533dfade24f20a5b10d7f832d8043df4a21da0fff79e"
 
   url "https://github.com/barockok/uttero/raw/main/uttero-#{version}.dmg"
   name "uttero"
