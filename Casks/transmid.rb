@@ -2,8 +2,8 @@
 # writes the whole cask from this file with macos/scripts/render-cask.py: the two @-marked fields below become the
 # version (without the v) and the sha256 of the DMG. Edit the cask here, not in the tap.
 cask "transmid" do
-  version "0.1.0-rc.41"
-  sha256 "078668d213ee6045c897dac874b2bf49a639e4801880ded14d581ba7dc75cf7f"
+  version "0.1.0-rc.42"
+  sha256 "91aeae8d88c7d3c79a41b257b101a84235e51b6f27dbb9abd3f640b468a7cd01"
 
   url "https://github.com/barockok/transmid-releases/releases/download/v#{version}/transmid-#{version}.dmg"
   name "Transmid"
