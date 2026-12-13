@@ -2,10 +2,10 @@
 # writes the whole cask from this file with macos/scripts/render-cask.py: the two @-marked fields below become the
 # version (without the v) and the sha256 of the DMG. Edit the cask here, not in the tap.
 cask "transmid" do
-  version "0.1.0-rc.48"
-  sha256 "10ca03a030bba2fc3cb3fbc1a1c93dd022e24d48d69f14ead76b50ce21318d90"
+  version "0.1.0-rc.49"
+  sha256 "65acd8a84ea67131e347ff3fa26989550e715b0398bb8cb683057b00c5b5cfcb"
 
-  url "https://github.com/barockok/transmid-releases/releases/download/v#{version}/transmid-#{version}.dmg"
+  url "https://github.com/barockok/transmid-releases/releases/download/v#{version}/Transmid-#{version}.dmg"
   name "Transmid"
   desc "Menu bar app that sets up and runs the Transmid relay on your Mac"
   homepage "https://github.com/barockok/transmid-releases"
@@ -18,7 +18,7 @@ cask "transmid" do
   auto_updates true
   depends_on macos: ">= :sequoia"
 
-  app "transmid.app"
+  app "Transmid.app"
 
   # The relay's launch agent runs the engine inside the app; stop it with the app.
   uninstall launchctl: "dev.transmid.relay"
