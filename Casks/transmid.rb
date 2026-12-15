@@ -1,17 +1,17 @@
-# Template for Casks/transmid.rb in barockok/homebrew-tap. The release workflow (.github/workflows/macos-release.yml)
+# Template for Casks/transmid.rb in barockok/homebrew-tap. The release workflow (.github/workflows/release.yml)
 # writes the whole cask from this file with macos/scripts/render-cask.py: the two @-marked fields below become the
 # version (without the v) and the sha256 of the DMG. Edit the cask here, not in the tap.
 cask "transmid" do
-  version "0.1.0-rc.56"
-  sha256 "a6c7030937f5a72e4dc338dca13b9fee49c252352d2bd2442684a0bc530ef56d"
+  version "0.2.1"
+  sha256 "ef9217ef4a2d727856b6a34cb0f6e95558cfcc373e6ed6284908f2304c8482b4"
 
-  url "https://github.com/barockok/transmid-releases/releases/download/v#{version}/Transmid-#{version}.dmg"
+  url "https://github.com/transmid-dev/transmid-relay-release/releases/download/v#{version}/Transmid-#{version}.dmg"
   name "Transmid"
   desc "Menu bar app that sets up and runs the Transmid relay on your Mac"
-  homepage "https://github.com/barockok/transmid-releases"
+  homepage "https://github.com/transmid-dev/transmid-relay-release"
 
   livecheck do
-    url "https://raw.githubusercontent.com/barockok/transmid-releases/main/appcast.xml"
+    url "https://raw.githubusercontent.com/transmid-dev/transmid-relay-release/main/appcast.xml"
     strategy :sparkle, &:short_version
   end
 
