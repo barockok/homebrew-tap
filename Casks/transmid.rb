@@ -2,16 +2,17 @@
 # writes the whole cask from this file with macos/scripts/render-cask.py: the two @-marked fields below become the
 # version (without the v) and the sha256 of the DMG. Edit the cask here, not in the tap.
 cask "transmid" do
-  version "0.2.1"
-  sha256 "a0c8ff501bc1f7388137382d0ff51f45961dbc53a35323f546ab0988e72cd863"
+  version "0.2.2"
+  sha256 "75c61931ff9235094c6ac70ae790a1076f92a7b47fa5c774f78b2f4edfaedf5f"
 
-  url "https://github.com/transmid-dev/transmid-relay-release/releases/download/v#{version}/Transmid-#{version}.dmg"
+  url "https://get.transmid.dev/v#{version}/Transmid-#{version}.dmg",
+      verified: "get.transmid.dev/"
   name "Transmid"
   desc "Menu bar app that sets up and runs the Transmid relay on your Mac"
-  homepage "https://github.com/transmid-dev/transmid-relay-release"
+  homepage "https://transmid.dev"
 
   livecheck do
-    url "https://raw.githubusercontent.com/transmid-dev/transmid-relay-release/main/appcast.xml"
+    url "https://get.transmid.dev/appcast.xml"
     strategy :sparkle, &:short_version
   end
 
